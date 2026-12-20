@@ -1,3 +1,5 @@
 __pycache__/
 *.pyc
 .DS_Store
+scr03_katalog_frank/hasil/model_kategori.csv
+scr03_katalog_frank/hasil/peta_harga.csv
