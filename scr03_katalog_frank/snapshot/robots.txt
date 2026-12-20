@@ -1,0 +1,14 @@
+User-Agent: *
+Allow: /
+Disallow: /search
+Disallow: /accounts
+Disallow: /*?page=
+Disallow: /login
+Disallow: /?utm
+
+User-Agent: Googlebot
+User-Agent: Googlebot-Mobile
+User-Agent: Googlebot-Image
+Allow: /
+
+Sitemap: https://frankandcojewellery.com/sitemap.xml
